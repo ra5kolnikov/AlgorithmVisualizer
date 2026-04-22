@@ -1,0 +1,60 @@
+# =========================
+# Qt / Qt Creator
+# =========================
+
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# Qt Creator build folders
+build-*/
+build*/
+debug/
+release/
+
+# Qt moc / uic / rcc generated
+moc_*
+ui_*
+qrc_*
+
+# =========================
+# CMake (если вдруг используешь)
+# =========================
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# =========================
+# Compiled output
+# =========================
+
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# =========================
+# OS junk
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
+# =========================
+# IDE stuff
+# =========================
+
+.vscode/
+.idea/
